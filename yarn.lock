@@ -3141,10 +3141,10 @@ obug@^2.1.1:
   resolved "https://registry.yarnpkg.com/obug/-/obug-2.2.1.tgz#9c453efeeda822050eb9774242e969c784d64d78"
   integrity sha512-XrsrhT5sybtKI6wakr2SPOlGZWWYbUXZ7a0jT8/QOeAPau+1X/bSegNe5YR75oJmEZQbKningirmGOEJCIk61Q==
 
-oidc-spa@10.2.19:
-  version "10.2.19"
-  resolved "https://registry.yarnpkg.com/oidc-spa/-/oidc-spa-10.2.19.tgz#ea750e21742facaab826fd1f3849ac9c2edeb56e"
-  integrity sha512-UrTIm111/JQkdlRL/NZXU2vk+uYan8jZmg289R1Mag54dRKNRA0iRq1Yon+XW92JQNzLF+K2WIoQYdqNz4cyZw==
+oidc-spa@10.2.20:
+  version "10.2.20"
+  resolved "https://registry.yarnpkg.com/oidc-spa/-/oidc-spa-10.2.20.tgz#253ab86c69d60aa6b3cdc3793b9ca7ab35d0150c"
+  integrity sha512-cax5PJ50IpDNQbtr1aJdDyLZT6UhK8b+8ZFYErfBT/ZXtt/Mz7ym28VdyOL+QI6pEr6ds9v8uyM5HKKIUqcMrQ==
 
 onetime@^7.0.0:
   version "7.0.0"
