@@ -1242,12 +1242,12 @@
   dependencies:
     "@tanstack/query-core" "5.101.4"
 
-"@tanstack/react-router-devtools@1.167.5":
-  version "1.167.5"
-  resolved "https://registry.yarnpkg.com/@tanstack/react-router-devtools/-/react-router-devtools-1.167.5.tgz#83669daa42639fb2ca0339687e924e8a1eb3b61a"
-  integrity sha512-holkDVY2mdkxHFFTQZnQFi5qwN17RRZWX0806N1lzLzF7k/IYM+GtIQeIjQZlqpm+s3+nf4HxVfs89M5tr5yoQ==
+"@tanstack/react-router-devtools@1.167.7":
+  version "1.167.7"
+  resolved "https://registry.yarnpkg.com/@tanstack/react-router-devtools/-/react-router-devtools-1.167.7.tgz#c037cabdfaa15982bc16f0615138ca5c13c83c33"
+  integrity sha512-BNC1NMLCmqpW5Mz8PalgT48gtPxCgIOKwPlU2k9CmLreUrXRxvIqDf61T/JH0gSZUMhJ4hXa9YqRhk+xH/D47g==
   dependencies:
-    "@tanstack/router-devtools-core" "1.168.5"
+    "@tanstack/router-devtools-core" "1.168.7"
 
 "@tanstack/react-router@^1.170.17":
   version "1.170.46"
@@ -1277,17 +1277,17 @@
     seroval "^1.6.7"
     seroval-plugins "^1.6.7"
 
-"@tanstack/router-devtools-core@1.168.5":
-  version "1.168.5"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-devtools-core/-/router-devtools-core-1.168.5.tgz#88294fc9606f82881a19129b217f295605fdae10"
-  integrity sha512-EfWRt1AQy5Xo3iol96UICKsno7DWa+X22zODnIe8ilPJWALWRKQuXlHA2UIGUyJG4qhmOsGlQp9SkIcKRlzI1Q==
+"@tanstack/router-devtools-core@1.168.7":
+  version "1.168.7"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-devtools-core/-/router-devtools-core-1.168.7.tgz#1de1947ac9cb0a44964089af66df6551c7ede663"
+  integrity sha512-JULQNL/iDYYa9HuqxS/8H3d7XbENJkFfoIhWUWBqJhlUJ18+t13p5gI9cE/YAVfg2D9C3vNYGNtxlar7b0nAKg==
 
 "@tanstack/router-devtools@^1.167.0":
-  version "1.167.5"
-  resolved "https://registry.yarnpkg.com/@tanstack/router-devtools/-/router-devtools-1.167.5.tgz#0cf9d521214e7b75f17414812c63c21735207644"
-  integrity sha512-2c+7K3VTzHn17RPP1cg4+ZPg0u+JHCG79Cety+9YhjeUAXzIWK3pc0VF6h2Q4Ww5XIoNpy9Y+YAtd6NJRISSQA==
+  version "1.167.7"
+  resolved "https://registry.yarnpkg.com/@tanstack/router-devtools/-/router-devtools-1.167.7.tgz#c2475eaade95ab8ccfcaf94de8b215fd85b65a67"
+  integrity sha512-NYW+lZyzxDsNfLsFdD0UBBvEgQtQScz4JaBAiD1p6Q3MHuZsFFPwNpdOY6yYXht46PoFXb3WD3fYXaNavq/aXw==
   dependencies:
-    "@tanstack/react-router-devtools" "1.167.5"
+    "@tanstack/react-router-devtools" "1.167.7"
 
 "@tanstack/router-generator@1.167.46":
   version "1.167.46"
